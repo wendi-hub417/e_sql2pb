@@ -1,0 +1,22 @@
+syntax = "proto3";
+
+option go_package ="./chat";
+
+package chat;
+
+// ------------------------------------ 
+// Messages
+// ------------------------------------ 
+
+
+
+// ------------------------------------ 
+// Rpc Func
+// ------------------------------------ 
+
+service Day11Service{ 
+
+
+}
+//go run amin.go sql2pb -go_package users -host 101.126.43.173 -package users -password 4ay1nkal3u8ed77y  -port 3306 -schema day3 -service_name users -user root -table users > shops.proto
+

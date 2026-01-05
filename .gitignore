@@ -1,0 +1,703 @@
+###################################
+#          Go 项目相关             #
+###################################
+
+boss-crawler/user_data/*
+
+# 二进制文件
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.dSYM
+
+# 测试二进制文件
+*.test
+*.test.exe
+
+# 输出目录
+/dist/
+/out/
+/bin/
+/pkg/
+
+# Go 模块
+cdc/go.sum
+
+# 依赖目录 (如使用 vendor)
+/vendor/
+
+# 编译缓存
+/.cache/
+
+# 工作区文件
+*.workspace
+
+# 覆盖率文件
+*.cover
+coverage.txt
+coverage.out
+*.coverage
+*.lcov
+profile.out
+
+# 调试文件
+debug
+debug.test
+__debug_bin
+
+# go.mod 替换本地路径
+replacements.toml
+
+
+###################################
+#         JetBrains IDE           #
+###################################
+
+# Covers JetBrains IDEs: IntelliJ, RubyMine, PhpStorm, AppCode, PyCharm, CLion, Android Studio, WebStorm and Rider
+
+# 用户特定文件
+.idea/**/workspace.xml
+.idea/**/tasks.xml
+.idea/**/usage.statistics.xml
+.idea/**/dictionaries/
+.idea/**/shelf/
+
+# AWS 用户特定
+.idea/**/aws.xml
+
+# 生成文件
+.idea/**/contentModel.xml
+
+# 敏感或高变动文件
+.idea/**/dataSources/
+.idea/**/dataSources.ids
+.idea/**/dataSources.local.xml
+.idea/**/sqlDataSources.xml
+.idea/**/dynamic.xml
+.idea/**/uiDesigner.xml
+.idea/**/dbnavigator.xml
+
+# Gradle
+.idea/**/gradle.xml
+.idea/**/libraries/
+
+# 基于文件的项目格式
+*.iws
+
+# 模块文件
+*.iml
+
+# IntelliJ
+out/
+
+# mpeltonen/sbt-idea 插件
+.idea_modules/
+
+# JIRA 插件
+atlassian-ide-plugin.xml
+
+# Cursive Clojure 插件
+.idea/replstate.xml
+
+# SonarLint 插件
+.idea/sonarlint/
+
+# Crashlytics 插件 (Android Studio 和 IntelliJ)
+com_crashlytics_export_strings.xml
+crashlytics.properties
+crashlytics-build.properties
+fabric.properties
+
+# Editor-based Rest Client
+.idea/httpRequests/
+
+# Android studio 3.1+ 序列化缓存文件
+.idea/caches/build_file_checksums.ser
+
+# 编译输出
+.idea/compiler.xml
+
+# 文件原型
+.idea/fileTemplates/
+
+# 版权配置
+.idea/copyright/
+
+# 运行配置
+.idea/runConfigurations/
+
+# 编码配置
+.idea/encodings.xml
+
+# Jar 仓库
+.idea/jarRepositories.xml
+
+# 杂项
+.idea/misc.xml
+
+# 模块
+.idea/modules.xml
+.idea/modules.xml.versionsBackup
+.idea/*.iml
+
+# SQLite 连接
+.idea/sqldialects.xml
+
+# UI 主题
+.idea/theme/
+
+# VCS 配置
+.idea/vcs.xml
+
+# 全局库
+.idea/libraries/
+
+# JetBrains 工作区
+*.iws
+
+# 项目文件
+*.ipr
+
+# 构建输出
+/out/
+/target/
+
+# 数据库查看器数据源
+dataSources/
+dataSources.local.xml
+
+# 动态模板
+dynamic.xml
+
+# 配置
+/*.idea/
+
+# 缓存
+.idea/caches/
+
+# 文件颜色
+.idea/fileColors.xml
+
+# 项目元数据
+.idea/projectCreationDate.txt
+
+# 索引
+.idea/indexLayout.xml
+
+# 远程开发
+.idea/remote-dev/
+
+# 检查配置文件
+.idea/inspectionProfiles/
+!*.profile
+
+# 代码格式化配置文件
+.idea/codeStyles/
+
+# JavaFX
+.idea/javafx.xml
+
+# Markdown 导航器
+.idea/markdown-navigator/
+.idea/markdown-navigator.xml
+
+
+###################################
+#           操作系统              #
+###################################
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+
+# Windows 缩略图缓存文件
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+
+# Windows 文件夹配置文件
+[Dd]esktop.ini
+
+# Windows 回收站
+$RECYCLE.BIN/
+
+# Windows 快捷方式
+*.lnk
+
+# Linux
+*~
+
+# KDE 目录偏好
+.directory
+
+
+###################################
+#         开发工具相关            #
+###################################
+
+# VS Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# Visual Studio
+.vs/
+.vscode/
+
+# Eclipse
+.project
+.classpath
+.settings/
+bin/
+
+# NetBeans
+/nbproject/private/
+/build/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# Sublime Text
+*.sublime-workspace
+*.sublime-project
+
+# Atom
+.atom/
+.idea/
+
+# EMACS
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+
+# Vim
+.*.swp
+*.swp
+*.swo
+.session
+.view.latex
+*.viminfo
+
+# Notepad++
+*.sdf
+
+# Kate
+*.kate-swp
+
+# Mylyn
+.context/
+*.xpi
+
+# 其他编辑器
+*.sublime-*
+.c9/
+*.launch
+
+
+###################################
+#         包管理器相关            #
+###################################
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.yarn-integrity
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# Ruby
+*.gem
+.bundle/
+.ruby-version
+.ruby-gemset
+
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Ivy
+ivy-*.xml
+
+# SBT
+dist/
+lib_managed/
+src_managed/
+project/boot/
+project/plugins/project/
+
+
+###################################
+#         临时文件                #
+###################################
+
+# 临时文件
+*.tmp
+*.temp
+*.log
+temp/
+tmp/
+
+# 备份文件
+*.bak
+*.backup
+*.old
+*.orig
+*.rej
+
+# 补丁文件
+*.patch
+*.diff
+
+# 系统文件
+*~
+
+
+###################################
+#         项目构建输出            #
+###################################
+
+# 编译产物
+/build/
+/out/
+/dist/
+/target/
+
+# 文档构建
+/docs/_build/
+/docs/_site/
+/site/
+/public/
+/static/docs/
+
+# 打包文件
+*.zip
+*.tar.gz
+*.tgz
+*.rar
+*.7z
+
+# 可执行文件
+/main
+/app
+/server
+/client
+
+# Docker 构建
+.docker/
+docker-compose.override.yml
+
+
+###################################
+#         数据库相关              #
+###################################
+
+# SQLite
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+
+# 临时数据库文件
+*.frm
+*.myd
+*.myi
+*.ibd
+
+# 数据库转储
+*.dump
+*.sql
+*.dmp
+
+
+###################################
+#         证书和密钥              #
+###################################
+
+# SSL 证书
+*.pem
+*.crt
+*.key
+*.csr
+
+# SSH 密钥
+*.pem
+*.ppk
+id_rsa
+id_dsa
+*.pub
+
+# API 密钥
+secrets.yaml
+secrets.yml
+secrets.json
+*.secret
+*.token
+
+
+###################################
+#         配置文件                #
+###################################
+
+# 环境变量文件
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env.*
+
+# 本地配置文件
+config/local.yaml
+config/local.yml
+config/local.json
+config/*.local.*
+
+# 用户特定配置
+.user.ini
+
+# 敏感数据文件
+secrets/
+keys/
+credentials/
+passwords/
+
+
+###################################
+#         日志文件                #
+###################################
+
+# 应用日志
+*.log
+logs/
+.log/
+log/
+
+# 调试日志
+debug.log
+error.log
+
+
+###################################
+#         缓存文件                #
+###################################
+
+# IDE 缓存
+.cache/
+.terraform/
+
+# 浏览器缓存
+.webassets-cache/
+
+# Sass 缓存
+.sass-cache/
+
+# 静态站点生成器缓存
+.jekyll-cache/
+.jekyll-metadata
+
+
+###################################
+#         特定框架                #
+###################################
+
+# Docker
+.dockerignore
+docker-compose.*.yml
+
+# Kubernetes
+k8s/
+manifests/
+
+# Terraform
+.terraform/
+terraform.tfstate
+terraform.tfstate.*
+*.tfvars
+.terraform.lock.hcl
+
+# Vagrant
+.vagrant/
+
+# Ansible
+*.retry
+
+# Azure
+.azure/
+
+# Google Cloud
+.gcloud/
+
+
+###################################
+#         测试相关                #
+###################################
+
+# 测试数据
+/testdata/
+/samples/
+/fixtures/
+
+# 测试报告
+/test-reports/
+/test-results/
+/junit-reports/
+
+# 性能分析
+pprof/
+cpu.prof
+mem.prof
+heap.prof
+
+
+###################################
+#         其他                    #
+###################################
+
+# 隐藏系统文件
+.*
+!.gitignore
+!.gitattributes
+!.editorconfig
+!.dockerignore
+!.golangci.yml
+
+# 多媒体文件
+*.mp4
+*.mov
+*.avi
+*.mp3
+*.wav
+
+# 图片文件
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+*.ico
+
+# 文档文件
+*.pdf
+*.doc
+*.docx
+*.xls
+*.xlsx
+*.ppt
+*.pptx
+
+# 归档文件
+*.tar
+*.gz
+*.bz2
+*.xz
+*.z
+
+# 字体文件
+*.ttf
+*.otf
+*.woff
+*.woff2
+
+# 3D 模型
+*.stl
+*.obj
+*.fbx
+
+# 游戏资源
+*.unity
+*.prefab
+*.mat
+*.asset
+
+# 特殊目录
+/downloads/
+/uploads/
+/export/
+/import/
+
+# 自定义目录（根据项目需要添加）
+/generated/
+/mocks/
+/proto/
+/wire_gen/
+/wire_setup.go
+/third_party/
+/external/
+
+# 项目特定排除
+# /local/
+# /deploy/
+# /backup/
+# /archive/
+
+# 大型数据文件
+*.data
+*.dat
+*.h5
+*.hdf5
+*.npy
+*.npz
+
+# 机器学习模型
+*.pkl
+*.joblib
+*.model
+*.h5
+*.pb
+
+# 排除但保留某些文件示例
+# !.gitkeep
+# !.placeholder
+
+###################################
+#         自定义排除项            #
+###################################
+
+# 在此处添加项目特定的排除规则
+# 例如：
+# /my-custom-directory/
+# *.my-custom-extension
